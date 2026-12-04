@@ -1,0 +1,30 @@
+/* Starfall Survey — page chrome only. All in-game art is drawn on the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #04060d; height: 100%; }
+body {
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  color: #cfe3ff;
+  min-height: 100vh;
+}
+#stage { width: min(1280px, 100vw); margin: 0 auto; }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #04060d;
+  border: 1px solid #1d2c4a;
+  border-radius: 6px;
+  cursor: crosshair;
+}
+#help {
+  margin-top: 8px;
+  padding: 8px 12px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #9db4d8;
+  background: #0a1224;
+  border: 1px solid #1d2c4a;
+  border-radius: 6px;
+}
+#help strong { color: #ffd76a; letter-spacing: 1px; }
+#help b { color: #e8f1ff; }
